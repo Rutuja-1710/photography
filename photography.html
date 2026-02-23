@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rutuja Photography</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+        }
+
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            background: black;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #f5c542;
+        }
+
+        
+        .hero {
+            height: 90vh;
+            background: url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero-content button {
+            padding: 12px 30px;
+            border: none;
+            background-color: #f5c542;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 30px;
+        }
+
+        .hero-content button:hover {
+            background-color: white;
+        }
+
+        
+        .about {
+            padding: 80px;
+            text-align: center;
+            background-color: #1c1c1c;
+        }
+
+        .about h2 {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        
+        .gallery {
+            padding: 80px;
+            text-align: center;
+        }
+
+        .gallery h2 {
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        
+        .contact {
+            padding: 60px;
+            text-align: center;
+            background-color: #1c1c1c;
+        }
+
+        .contact h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .contact button {
+            padding: 10px 25px;
+            border: none;
+            background-color: #f5c542;
+            color: black;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: white;
+        }
+
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: black;
+            font-size: 14px;
+            color: gray;
+        }
+
+        
+        @media (max-width: 900px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <div class="navbar">
+        <div class="logo">RUTUJA PHOTOGRAPHY</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+    
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Capturing Moments That Matter</h1>
+            <p>Professional Photographer | Creative Storyteller</p>
+            <button>View My Work</button>
+        </div>
+    </div>
+
+    <div class="about">
+        <h2>About Me</h2>
+        <p>
+            Hi, I'm Rutuja, a passionate professional photographer specializing in portrait, travel, 
+            and lifestyle photography. I believe every picture tells a story, and my goal is to capture 
+            emotions, light, and authentic moments that last forever.
+        </p>
+    </div>
+
+    
+    <div class="gallery">
+        <h2>My Portfolio</h2>
+        <div class="gallery-grid">
+            <img src="https://i.pinimg.com/736x/62/e3/91/62e3919bcd957c00a9e5866c0972130b.jpg">
+            <img src="https://i.pinimg.com/1200x/a2/4c/20/a24c205d8cfcb9270e90f6be69940ad6.jpg">
+            <img src="https://i.pinimg.com/736x/07/2e/c3/072ec3d245e0c88f7657c86e3ca4ceb4.jpg">
+            <img src="https://i.pinimg.com/736x/a4/3c/7c/a43c7c0fa16f8dca3f1751aa9e7505c5.jpg">
+            <img src="https://i.pinimg.com/736x/c5/67/71/c56771705b0a2a8ea97b0f16596b290b.jpg">
+            <img src="https://i.pinimg.com/736x/d2/60/c9/d260c9159ae6ef22bdcb146c7d1319c2.jpg">
+        </div>
+    </div>
+
+    
+    <div class="contact">
+        <h2>Let's Work Together</h2>
+        <p>Interested in booking a session or collaborating? I'd love to hear from you.</p>
+        <button>Contact Me</button>
+    </div>
+
+  
+    <div class="footer">
+        © 2026 Rutuja Photography | All Rights Reserved
+    </div>
+
+</body>
+</html>
